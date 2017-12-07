@@ -1,1 +1,1 @@
-Welcome to the vplot wiki!
+Welcome to the wiki page for vplot, a 2d plotting library. Contributions to vplot and to this wiki are welcome. Note that vplot is far from being as complete feature-wise as libraries such as matplotlib, ggplot and etc. For OCaml, you might also want to take a look at the [Archimedes](http://archimedes.forge.ocamlcore.org/) library, which should be generally better than vplot. Also, note that vplot's api is not mature yet and is subject to change. 
